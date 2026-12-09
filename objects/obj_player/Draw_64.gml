@@ -26,3 +26,9 @@ for (var _i = 0; _i < array_length(inventory_array); _i ++) {
 		draw_set_colour(c_white);
 	}
 }
+
+draw_set_colour(c_lime);
+draw_rectangle(45,45,55+energy-1,105, false);
+draw_set_colour(c_green);
+draw_rectangle(50,50,50+energy-1,100, false);
+draw_set_colour(c_white);

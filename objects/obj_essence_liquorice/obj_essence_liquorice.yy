@@ -8,8 +8,8 @@
   "name":"obj_essence_liquorice",
   "overriddenProperties":[],
   "parent":{
-    "name":"RickyRoad",
-    "path":"RickyRoad.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":{
     "name":"obj_essence_chocolate",

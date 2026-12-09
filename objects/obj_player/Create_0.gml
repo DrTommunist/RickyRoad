@@ -7,8 +7,12 @@ enum seed {
 	biscuit,
 }
 
+collision_map = layer_tilemap_get_id(layer_get_id("Coll"));
+
 walk_sp = 6;
 seed_selected = seed.chocolate;
+
+energy = 10;
 
 close_x = true;
 close_y = true;
